@@ -1,4 +1,4 @@
-# 🏨 Hotel Booking Website
+# 🏨 HotelBook — HTML Hotel Booking Landing Page
 
 A one-page **hotel landing page** for a fictional hotel brand, **HotelBook**. 🛏️ It shows a full-screen hero, three popular rooms with their nightly price, an About block, a contact form and a footer. A **Book Now** button opens a small booking pop-up.
 
