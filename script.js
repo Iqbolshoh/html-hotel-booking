@@ -13,8 +13,8 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 let lastTrigger = null;
 
 function formatSom(amount) {
-  // "1 920 000 so'm": groups of three digits, non-breaking spaces so a price never wraps.
-  return String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + "\u00a0so'm";
+  // "1 920 000 söm": groups of three digits, non-breaking spaces so a price never wraps.
+  return String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + "\u00a0söm";
 }
 
 function isoDate(date) {

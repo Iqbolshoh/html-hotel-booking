@@ -1,6 +1,6 @@
 # 🏨 HotelBook — HTML Hotel Booking Landing Page
 
-A one-page **hotel landing page** for a fictional hotel brand, **HotelBook**. 🛏️ It shows a full-screen hero, three popular rooms with their nightly price in so'm, an About block, a contact form and a footer. A **Book Now** button opens a booking pop-up that checks the dates and shows the total for your stay.
+A one-page **hotel landing page** for a fictional hotel brand, **HotelBook**. 🛏️ It shows a full-screen hero, three popular rooms with their nightly price in söm, an About block, a contact form and a footer. A **Book Now** button opens a booking pop-up that checks the dates and shows the total for your stay.
 
 Plain **HTML, CSS and JavaScript**. No build step, no dependencies, no backend. ⚡
 
@@ -27,11 +27,11 @@ Plain **HTML, CSS and JavaScript**. No build step, no dependencies, no backend. 
 
 - 🧭 **Sticky navigation bar** with anchor links to Home, Rooms, About and Contact.
 - 🌃 **Full-screen hero** with a darkened hotel photo and a **Start Booking** call to action.
-- 🛏️ **Popular Rooms** grid: Luxury Suite (1 920 000 so'm), Deluxe Room (1 410 000 so'm) and Standard Room (890 000 so'm) per night, each with a photo and a **Book this room** button.
+- 🛏️ **Popular Rooms** grid: Luxury Suite (1 920 000 söm), Deluxe Room (1 410 000 söm) and Standard Room (890 000 söm) per night, each with a photo and a **Book this room** button.
 - 💡 **About Us** block with three highlight cards (500+ hotels, fast booking, best prices).
 - 📩 **Contact section** with a name / email / message form that shows an error or a thank-you message, next to clickable email and phone links.
 - 🧾 **Booking pop-up** with name, room and check-in / check-out dates. Past dates and a check-out before check-in are blocked.
-- 💰 **Live total** in so'm: nights × nightly price, updated as you pick the dates.
+- 💰 **Live total** in söm: nights × nightly price, updated as you pick the dates.
 - ⌨️ Closes with ✕, **Esc** or a click outside, and focus returns to the button that opened it.
 - 📱 **Responsive** layout: three, two or one room column, and a compact navbar at 390 px.
 - ✨ **Hover effects** on buttons, room cards and About cards.
@@ -74,7 +74,7 @@ Plain **HTML, CSS and JavaScript**. No build step, no dependencies, no backend. 
 ## 🧭 How to Use
 
 1. 👀 Scroll through the page, or jump to a section from the navigation bar.
-2. 🛏️ Compare the three rooms and their nightly prices in so'm.
+2. 🛏️ Compare the three rooms and their nightly prices in söm.
 3. 🧾 Click **Book Now**, **Start Booking** or a room's **Book this room** button.
 4. 📅 Enter your name, pick a room and the dates, and check the total.
 5. ✅ Click **Confirm Booking**, or close the pop-up with ✕, **Esc** or a click outside.
@@ -103,7 +103,7 @@ python3 -m http.server 8000
 html-hotel-booking/
 ├── index.html      # page markup: navbar, hero, rooms, about, contact, footer, booking pop-up
 ├── style.css       # all styles
-├── script.js       # booking pop-up, date checks, so'm total, form messages
+├── script.js       # booking pop-up, date checks, söm total, form messages
 ├── screenshots/    # images used in this README
 ├── LICENSE
 └── README.md
